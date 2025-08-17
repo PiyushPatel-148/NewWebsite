@@ -1,0 +1,27 @@
+body{
+  display: flex;
+  align-items:center;
+  justify-content: center;
+}
+p{
+  color : white;
+}
+.text{
+  /* display: flex; */
+  background-color: purple;
+  padding: 50px;
+  border-radius: 15px;
+}
+.no-btn, .okay-btn {
+  transition: transform 0.2s ease;
+}
+.message {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.message.show {
+  opacity: 1;
+  transform: translateY(0);
+}
